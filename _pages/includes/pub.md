@@ -77,3 +77,6 @@ Yiwei Fu\*, Yuxing Zhang\*, **Chunchun Chen**\*, Jianwen Ma, Quan Yuan, Rong-Che
 - Differentiated graph regularized non-negative matrix factorization for semi-supervised community detection. **Chunchun Chen**, Wenjie Zhu, Bo Peng. Physica A: Statistical Mechanics and its Applications 2022.
 - Towards robust community detection via extreme adversarial attacks, **Chunchun Chen**, Wenjie Zhu, Bo Peng, Huijuan Lu, ICPR 2022.
 - Self-supervised embedding for subspace clustering. Wenjie Zhu, Bo Peng, **Chunchun Chen**. CIKM 2021.
+
+# Preprints <small style="font-weight: normal;">( \* denotes equal contribution)</small>
+- scOPD: Routed On-Policy Self-Distillation for LLM-Based Single-Cell Annotation. Zhiyin Yu, Yuchen Mou, Songtao Huang, Shuaiyu Zhang, Xing Wei, **Chunchun Chen**, Wei Ye, Xiao Luo, Zhonghai Wu, Xiangchao Yan, Lei Bai, Shiyang Feng, Bo Zhang. https://arxiv.org/abs/2611.31257.
