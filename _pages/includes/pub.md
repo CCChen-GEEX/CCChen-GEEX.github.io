@@ -1,3 +1,7 @@
+# Preprints <small style="font-weight: normal;">( \* denotes equal contribution)</small>
+- Not Just Fighting Back, But Aiming Right: Direction-Aware Test-Time Counterattacks for Robust Vision-Language Models. **Chunchun Chen**, Li Gu, Weidong Zhang, Zhaokai Sun, Yuxing Zhang, Xiaofeng Cao, Yuanqiang Zhou, Rui Fan, Xin Sun, Tiantian He, Wei Ye.
+- scOPD: Routed On-Policy Self-Distillation for LLM-Based Single-Cell Annotation. Zhiyin Yu, Yuchen Mou, Songtao Huang, Shuaiyu Zhang, Xing Wei, **Chunchun Chen**, Wei Ye, Xiao Luo, Zhonghai Wu, Xiangchao Yan, Lei Bai, Shiyang Feng, Bo Zhang. https://arxiv.org/abs/2611.31257.
+
 # Publications <small style="font-weight: normal;">( \* denotes equal contribution)</small>
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS-26</div><img src='images/TRACE.png' alt="not available" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -77,6 +81,3 @@ Yiwei Fu\*, Yuxing Zhang\*, **Chunchun Chen**\*, Jianwen Ma, Quan Yuan, Rong-Che
 - Differentiated graph regularized non-negative matrix factorization for semi-supervised community detection. **Chunchun Chen**, Wenjie Zhu, Bo Peng. Physica A: Statistical Mechanics and its Applications 2022.
 - Towards robust community detection via extreme adversarial attacks, **Chunchun Chen**, Wenjie Zhu, Bo Peng, Huijuan Lu, ICPR 2022.
 - Self-supervised embedding for subspace clustering. Wenjie Zhu, Bo Peng, **Chunchun Chen**. CIKM 2021.
-
-# Preprints <small style="font-weight: normal;">( \* denotes equal contribution)</small>
-- scOPD: Routed On-Policy Self-Distillation for LLM-Based Single-Cell Annotation. Zhiyin Yu, Yuchen Mou, Songtao Huang, Shuaiyu Zhang, Xing Wei, **Chunchun Chen**, Wei Ye, Xiao Luo, Zhonghai Wu, Xiangchao Yan, Lei Bai, Shiyang Feng, Bo Zhang. https://arxiv.org/abs/2611.31257.
