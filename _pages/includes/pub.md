@@ -1,8 +1,8 @@
-# Preprints <small style="font-weight: normal;">( \* denotes equal contribution)</small>
+# Preprints <small style="font-weight: normal;">(\* denotes equal contribution)</small>
 - [Not Just Fighting Back, But Aiming Right: Direction-Aware Test-Time Counterattacks for Robust Vision-Language Models](https://arxiv.org/abs/2612.01026). **Chunchun Chen**, Li Gu, Weidong Zhang, Zhaokai Sun, Yuxing Zhang, Xiaofeng Cao, Yuanqiang Zhou, Rui Fan, Xin Sun, Tiantian He, Wei Ye.
 - [scOPD: Routed On-Policy Self-Distillation for LLM-Based Single-Cell Annotation](https://arxiv.org/abs/2611.31257). Zhiyin Yu, Yuchen Mou, Songtao Huang, Shuaiyu Zhang, Xing Wei, **Chunchun Chen**, Wei Ye, Xiao Luo, Zhonghai Wu, Xiangchao Yan, Lei Bai, Shiyang Feng, Bo Zhang.
 
-# Publications <small style="font-weight: normal;">( \* denotes equal contribution)</small>
+# Publications <small style="font-weight: normal;">(\* denotes equal contribution)</small>
 {: #publications}
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS-26</div><img src='images/TRACE.png' alt="not available" width="100%"></div></div>
