@@ -215,7 +215,12 @@
       {% endif %}
     </div>
   </div>
-  {% if page.url == '/' and site.visitor_map_image_url %}
+  {% if page.url == '/' and site.visitor_map_widget_url %}
+    <figure class="author__visitor-map">
+      <figcaption>Visitor Map</figcaption>
+      <script id="mapmyvisitors" src="{{ site.visitor_map_widget_url | escape }}"></script>
+    </figure>
+  {% elsif page.url == '/' and site.visitor_map_image_url %}
     <figure class="author__visitor-map">
       <figcaption>Visitor Map</figcaption>
       <a href="{{ site.visitor_map_image_url | escape }}" target="_blank" rel="noopener noreferrer" aria-label="Open full-size visitor map in a new tab">
