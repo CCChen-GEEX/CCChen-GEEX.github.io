@@ -218,9 +218,13 @@
   {% if page.url == '/' and site.visitor_map_image_url %}
     <figure class="author__visitor-map">
       <figcaption>Visitor Map</figcaption>
-      <a href="{{ site.visitor_map_stats_url | escape }}">
-        <img src="{{ site.visitor_map_image_url | escape }}" alt="Visitor map and country statistics" referrerpolicy="no-referrer">
+      <a href="{{ site.visitor_map_image_url | escape }}" target="_blank" rel="noopener noreferrer" aria-label="Open full-size visitor map in a new tab">
+        <img src="{{ site.visitor_map_image_url | escape }}" alt="World map of homepage visitors by country" width="800" height="375" referrerpolicy="no-referrer">
       </a>
+      <div class="author__visitor-map-links">
+        <a href="{{ site.visitor_map_image_url | escape }}" target="_blank" rel="noopener noreferrer">Enlarge map</a>
+        <a href="{{ site.visitor_map_stats_url | escape }}">Country stats</a>
+      </div>
     </figure>
   {% endif %}
 </div>

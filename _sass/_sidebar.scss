@@ -255,7 +255,8 @@
 
 .author__visitor-map {
   margin: 0.75rem 0 0;
-  max-width: 220px;
+  width: 100%;
+  max-width: 400px;
 
   figcaption {
     margin: 0 0 0.25rem;
@@ -264,9 +265,17 @@
 
   img {
     display: block;
-    max-width: 100%;
+    width: 100%;
     height: auto;
   }
+}
+
+.author__visitor-map-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.75rem;
+  margin-top: 0.25rem;
+  font-size: 0.875rem;
 }
 
 .author__urls_sm{
