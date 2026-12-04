@@ -218,7 +218,9 @@
   {% if page.url == '/' and site.visitor_map_image_url %}
     <figure class="author__visitor-map">
       <figcaption>Visitor Map</figcaption>
-      <img src="{{ site.visitor_map_image_url | escape }}" alt="World map showing the countries of homepage visitors" referrerpolicy="no-referrer">
+      <a href="{{ site.visitor_map_stats_url | escape }}">
+        <img src="{{ site.visitor_map_image_url | escape }}" alt="Visitor map and country statistics" referrerpolicy="no-referrer">
+      </a>
     </figure>
   {% endif %}
 </div>
