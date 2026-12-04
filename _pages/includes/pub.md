@@ -3,6 +3,8 @@
 - [scOPD: Routed On-Policy Self-Distillation for LLM-Based Single-Cell Annotation](https://arxiv.org/abs/2611.31257). Zhiyin Yu, Yuchen Mou, Songtao Huang, Shuaiyu Zhang, Xing Wei, **Chunchun Chen**, Wei Ye, Xiao Luo, Zhonghai Wu, Xiangchao Yan, Lei Bai, Shiyang Feng, Bo Zhang.
 
 # Publications <small style="font-weight: normal;">( \* denotes equal contribution)</small>
+{: #publications}
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS-26</div><img src='images/TRACE.png' alt="not available" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 [Test-Time Graph Recalibration: Enhancing Robust Zero-Shot Inference for Graph Foundation Models]() \\
