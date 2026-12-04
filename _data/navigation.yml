@@ -3,7 +3,7 @@ main:
     url: "#about-me"
   - title: "News"
     url: "#news"
-  - title: "Projects and Publications"
+  - title: "Publications"
     url: "#publications"
   - title: "Services"
     url: "#services"
