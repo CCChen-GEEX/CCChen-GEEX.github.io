@@ -16,3 +16,5 @@ redirect_from:
 {% include_relative includes/services.md %}
 
 {% include_relative includes/honors.md %}
+
+{% include visitor-map.html %}
