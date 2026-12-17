@@ -1,4 +1,6 @@
 # News
+2026.12.17: 🎉 Four papers accepted to ICLR 2027! Congrats to all co-authors.
+
 2026.10.16: 🎉 Awarded the NeurIPS-26 Financial Assistance Award!
 
 2026.09.25: 🎉 Two papers accepted to NeurIPS-26! Congrats to co-authors.
