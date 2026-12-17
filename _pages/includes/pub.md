@@ -15,13 +15,6 @@ Bohan Li\*, **Chunchun Chen**\*, Zhengxuan Chen, Xiaofeng Cao, Yi Bin, Yuanqiang
 </div>
 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR-27</div><img src='images/HESTIA.png' alt="HESTIA overview" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-[Hierarchical Urban Representation Pretraining from Large-Scale Geospatial Data](https://openreview.net/pdf?id=P5oAeWZ1uu) \\
-Yuxing Zhang, Yixuan Wang, Yixuan Jiang, Changwen Zhao, Jun Wang, **Chunchun Chen**, Yiwei Fu, Jing Liu, Guanjie Zheng, Guirong Xue, Linghe Kong
-</div>
-</div>
-
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR-27</div><img src='images/UNICO.png' alt="UNICO overview" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 [UniCO: Fostering Cross-Domain and Cross-Modal Generalization for Graph Foundation Models via Unified Covariance Operators](https://openreview.net/pdf?id=nxVNjtx9cD) \\
@@ -33,6 +26,13 @@ Yue Niu, Zhaokai Sun, **Chunchun Chen**, Xiaofeng Cao, Xin Sun, Hanli Wang, Ambu
 <div class='paper-box-text' markdown="1">
 [Think Simpler to Solve Harder: Difficulty-Aware Adaptive Reasoning via Token Entropy](https://openreview.net/pdf?id=McyllB4POR) \\
 Jinyang Wu, Yang Liu, **Chunchun Chen**, Xiaofeng Cao, Yichao Tang, Yi Bin, Rui Fan, Xin Sun, Wei Ye
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR-27</div><img src='images/HESTIA.png' alt="HESTIA overview" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+[Hierarchical Urban Representation Pretraining from Large-Scale Geospatial Data](https://openreview.net/pdf?id=P5oAeWZ1uu) \\
+Yuxing Zhang, Yixuan Wang, Yixuan Jiang, Changwen Zhao, Jun Wang, **Chunchun Chen**, Yiwei Fu, Jing Liu, Guanjie Zheng, Guirong Xue, Linghe Kong
 </div>
 </div>
 
