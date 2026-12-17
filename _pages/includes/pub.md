@@ -9,13 +9,13 @@
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS-26</div><img src='images/TRACE.png' alt="not available" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
-[Test-Time Graph Recalibration: Enhancing Robust Zero-Shot Inference for Graph Foundation Models](https://openreview.net/pdf?id=2vn2dWrcD4) \\
+[Test-Time Graph Recalibration: Enhancing Robust Zero-Shot Inference for Graph Foundation Models](https://openreview.net/pdf?id=2vn2dWrcD4) [Code](https://github.com/CCChen-GEEX/TRACE) \\
 **Chunchun Chen**, Zhen Luo, Xing Wei, Yuxing Zhang, Xiaofeng Cao, Rui Fan, Ambuj Singh, Wei Ye
 </div>
 </div>
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS-26</div><img src='images/GCBM.png' alt="not available" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
-[The Graph Concept Bottleneck: Decoding Combinatorial Reasoning in GNNs for Interpretability](https://openreview.net/pdf?id=XNzMICeQlD) \\
+[The Graph Concept Bottleneck: Decoding Combinatorial Reasoning in GNNs for Interpretability](https://openreview.net/pdf?id=XNzMICeQlD) [Code](https://github.com/niu131/gcbm-main) \\
 Yue Niu, Zhaokai Sun, Jiayi Yang, **Chunchun Chen**, Xiaofeng Cao, Rui Fan, Xin Sun, Wei Ye
 </div>
 </div>
