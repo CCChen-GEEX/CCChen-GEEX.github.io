@@ -27,13 +27,13 @@ Yiwei Fu\*, **Chunchun Chen**\*, Yuxing Zhang\*, Weizhi Zhang, Guanjie Zheng, We
 </div>
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CIKM-26</div><img src='images/GAGT.png' alt="not available" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
-[Gradual Adversarial Graph Transfer: Stabilizing Alignment with Dual Transitional Domains](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=K5aA_AUAAAAJ&sortby=pubdate&citation_for_view=K5aA_AUAAAAJ:j3f4tGmQtD8C) \\
+[Gradual Adversarial Graph Transfer: Stabilizing Alignment with Dual Transitional Domains](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=K5aA_AUAAAAJ&sortby=pubdate&citation_for_view=K5aA_AUAAAAJ:j3f4tGmQtD8C) <a class="paper-code-link" href="https://github.com/GEEX-Weixing/GAGT-CIKM">[Code]</a> \\
 Xing Wei, Jiayi Yang, **Chunchun Chen**, Chenrun Wang, Xin Sun, Ming Li, Rui Fan, Hanli Wang, Wei Ye
 </div>
 </div>
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML-26</div><img src='images/DyGMoCE.png' alt="not available" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
-[Fast Mixture of Curvature-Aware Experts for Diverse and Dynamic Graph Topologies](https://openreview.net/pdf?id=eIZlhnkH2W) \\
+[Fast Mixture of Curvature-Aware Experts for Diverse and Dynamic Graph Topologies](https://openreview.net/pdf?id=eIZlhnkH2W) <a class="paper-code-link" href="https://github.com/YJYTJ/DyGMoCE">[Code]</a> \\
 Jiayi Yang, Xing Wei, **Chunchun Chen**, Yi Feng, Wengang Guo, Rui Fan, Xiaofeng Cao, Xin Sun, Wei Ye
 </div>
 </div>
@@ -45,7 +45,7 @@ Quan Yuan, **Chunchun Chen**, Yuxing Zhang, Yaxiu Yu, Xiaoming Ju
 </div>
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACL-26 Oral</div><img src='images/DataScarcity.png' alt="not available" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
-[A Survey of Reinforcement Learning for Large Language Models under Data Scarcity: Challenges and Solutions](https://aclanthology.org/2026.acl-long.1045.pdf) \\
+[A Survey of Reinforcement Learning for Large Language Models under Data Scarcity: Challenges and Solutions](https://aclanthology.org/2026.acl-long.1045.pdf) <a class="paper-code-link" href="https://github.com/YuZhiyin/Data-Efficient-RL">[Project]</a> \\
 Zhiyin Yu, Yuchen Mou, Juncheng Yan, Junyu Luo, **Chunchun Chen**, Xing Wei, Yunhui Liu, Hongru Sun, Yuxing Zhang, Jun Xu, Yatao Bian, Ming Zhang, Wei Ye, Tieke He, Jie Yang, Guanjie Zheng, Zhonghai Wu, Bo Zhang, Lei Bai, Xiao Luo
 </div>
 </div>
