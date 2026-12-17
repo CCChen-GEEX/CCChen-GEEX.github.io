@@ -51,31 +51,31 @@ Zhiyin Yu, Yuchen Mou, Juncheng Yan, Junyu Luo, **Chunchun Chen**, Xing Wei, Yun
 </div>
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI-26</div><img src='images/EDA.png' alt="not available" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
-[Edge Self-Adversarial Augmentation Enhances Graph Contrastive Learning Against Neighborhood Inconsistency](https://ojs.aaai.org/index.php/AAAI/article/download/39085/43047) \\
+[Edge Self-Adversarial Augmentation Enhances Graph Contrastive Learning Against Neighborhood Inconsistency](https://ojs.aaai.org/index.php/AAAI/article/download/39085/43047) <a class="paper-code-link" href="https://github.com/CCChen-GEEX/EDA-GCL">[Code]</a> \\
 **Chunchun Chen**, Xing Wei, Jiayi Yang, Chenrun Wang, Yiwei Fu, Yuxing Zhang, Xin Sun, Rui Fan, Wei Ye
 </div>
 </div>
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">TNNLS-26</div><img src='images/AMD.png' alt="not available" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
-[Adversarial Augmentation With Maximum Discrepancy for Graph Contrastive Learning](https://ieeexplore.ieee.org/abstract/document/11382041/) \\
+[Adversarial Augmentation With Maximum Discrepancy for Graph Contrastive Learning](https://ieeexplore.ieee.org/abstract/document/11382041/) <a class="paper-code-link" href="https://github.com/CCChen-GEEX/AMD-GCL">[Code]</a> \\
 **Chunchun Chen**, Xing Wei, Yuxing Zhang, Wei Ye
 </div>
 </div>
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">TMM-25</div><img src='images/BootSC.png' alt="not available" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
-[Bootstrap Deep Spectral Clustering with Optimal Transport](https://arxiv.org/pdf/2508.04200?) \\
+[Bootstrap Deep Spectral Clustering with Optimal Transport](https://arxiv.org/pdf/2508.04200?) <a class="paper-code-link" href="https://github.com/spdj2271/BootSC">[Code]</a> \\
 Wengang Guo, Wei Ye, **Chunchun Chen**, Xin Sun, Christian Böhm, Claudia Plant, Susanto Rahardja
 </div>
 </div>
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS-25</div><img src='images/PKD.png' alt="not available" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
-[Preference-driven Knowledge Distillation for Few-shot Node Classification](https://proceedings.neurips.cc/paper_files/paper/2025/file/954b0037b87b0a1e965b49452eecab76-Paper-Conference.pdf) \\
+[Preference-driven Knowledge Distillation for Few-shot Node Classification](https://proceedings.neurips.cc/paper_files/paper/2025/file/954b0037b87b0a1e965b49452eecab76-Paper-Conference.pdf) <a class="paper-code-link" href="https://github.com/GEEX-Weixing/PKD">[Code]</a> \\
 Xing Wei, **Chunchun Chen**, Rui Fan, Xiaofeng Cao, Sourav Medya, Wei Ye
 </div>
 </div>
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACL Findings-25</div><img src='images/MARK.png' alt="not available" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
-[Mark: Multi-agent collaboration with ranking guidance for text-attributed graph clustering](https://aclanthology.org/2025.findings-acl.314.pdf) \\
+[Mark: Multi-agent collaboration with ranking guidance for text-attributed graph clustering](https://aclanthology.org/2025.findings-acl.314.pdf) <a class="paper-code-link" href="https://github.com/fuyw-aisw/MARK">[Code]</a> \\
 Yiwei Fu\*, Yuxing Zhang\*, **Chunchun Chen**\*, Jianwen Ma, Quan Yuan, Rong-Cheng Tu, Xinli Huang, Wei Ye, Xiao Luo, Minghua Deng
 </div>
 </div>
