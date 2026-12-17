@@ -7,10 +7,34 @@
 # Publications <small style="font-weight: normal;">(\* denotes equal contribution)</small>
 {: #publications}
 
-- **Hierarchical Urban Representation Pretraining from Large-Scale Geospatial Data**. Yuxing Zhang, Yixuan Wang, Yixuan Jiang, Changwen Zhao, Jun Wang, **Chunchun Chen**, Yiwei Fu, Jing Liu, Guanjie Zheng, Guirong Xue, Linghe Kong. *ICLR 2027*.
-- **UniCO: Fostering Cross-Domain and Cross-Modal Generalization for Graph Foundation Models via Unified Covariance Operators**. Yue Niu, Zhaokai Sun, **Chunchun Chen**, Xiaofeng Cao, Xin Sun, Hanli Wang, Ambuj Singh, Wei Ye. *ICLR 2027*.
-- **Think Simpler to Solve Harder: Difficulty-Aware Adaptive Reasoning via Token Entropy**. Jinyang Wu, Yang Liu, **Chunchun Chen**, Xiaofeng Cao, Yichao Tang, Yi Bin, Rui Fan, Xin Sun, Wei Ye. *ICLR 2027*.
-- **Teachers Are Not Equal: Task-Flow Conditional Cross-Layer Knowledge Distillation for Efficient Flow-Based VLA Models**. Bohan Li\*, **Chunchun Chen**\*, Zhengxuan Chen, Xiaofeng Cao, Yi Bin, Yuanqiang Zhou, Rui Fan, Xin Sun, Wei Ye. *ICLR 2027*.
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR-27</div><img src='images/HESTIA.png' alt="HESTIA overview" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+[Hierarchical Urban Representation Pretraining from Large-Scale Geospatial Data](https://openreview.net/pdf?id=P5oAeWZ1uu) \\
+Yuxing Zhang, Yixuan Wang, Yixuan Jiang, Changwen Zhao, Jun Wang, **Chunchun Chen**, Yiwei Fu, Jing Liu, Guanjie Zheng, Guirong Xue, Linghe Kong
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR-27</div><img src='images/UNICO.png' alt="UNICO overview" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+[UniCO: Fostering Cross-Domain and Cross-Modal Generalization for Graph Foundation Models via Unified Covariance Operators](https://openreview.net/pdf?id=nxVNjtx9cD) \\
+Yue Niu, Zhaokai Sun, **Chunchun Chen**, Xiaofeng Cao, Xin Sun, Hanli Wang, Ambuj Singh, Wei Ye
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR-27</div><img src='images/ICLR-TRACE.png' alt="ICLR-TRACE overview" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+[Think Simpler to Solve Harder: Difficulty-Aware Adaptive Reasoning via Token Entropy](https://openreview.net/pdf?id=McyllB4POR) \\
+Jinyang Wu, Yang Liu, **Chunchun Chen**, Xiaofeng Cao, Yichao Tang, Yi Bin, Rui Fan, Xin Sun, Wei Ye
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR-27</div><img src='images/TFC-KD.png' alt="TFC-KD overview" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+[Teachers Are Not Equal: Task-Flow Conditional Cross-Layer Knowledge Distillation for Efficient Flow-Based VLA Models](https://openreview.net/pdf?id=CKUYgOyb5Z) \\
+Bohan Li\*, **Chunchun Chen**\*, Zhengxuan Chen, Xiaofeng Cao, Yi Bin, Yuanqiang Zhou, Rui Fan, Xin Sun, Wei Ye
+</div>
+</div>
+
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS-26</div><img src='images/TRACE.png' alt="not available" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
