@@ -113,3 +113,23 @@ h1:before, .anchor:before {
 .author__name, .author__bio, .page__content { overflow-wrap: anywhere; }
 summary { cursor: pointer; color: $link-color; }
 :target { scroll-margin-top: 5rem; }
+
+.page__content a.paper-code-link {
+    display: inline-block;
+    margin-inline-start: 0.35em;
+    padding: 0 0.4em;
+    border: 1px solid #d1d5db;
+    border-radius: 4px;
+    background: #f3f4f6;
+    color: #374151;
+    font-size: 0.85em;
+    white-space: nowrap;
+    text-decoration: none;
+
+    &:hover,
+    &:focus-visible {
+        background: #e5e7eb;
+        color: #111827;
+        text-decoration: underline;
+    }
+}
