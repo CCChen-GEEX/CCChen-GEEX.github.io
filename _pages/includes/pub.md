@@ -7,6 +7,14 @@
 # Publications <small style="font-weight: normal;">(\* denotes equal contribution)</small>
 {: #publications}
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR-27</div><img src='images/TFC-KD.png' alt="TFC-KD overview" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+[Teachers Are Not Equal: Task-Flow Conditional Cross-Layer Knowledge Distillation for Efficient Flow-Based VLA Models](https://openreview.net/pdf?id=CKUYgOyb5Z) \\
+Bohan Li\*, **Chunchun Chen**\*, Zhengxuan Chen, Xiaofeng Cao, Yi Bin, Yuanqiang Zhou, Rui Fan, Xin Sun, Wei Ye
+</div>
+</div>
+
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR-27</div><img src='images/HESTIA.png' alt="HESTIA overview" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 [Hierarchical Urban Representation Pretraining from Large-Scale Geospatial Data](https://openreview.net/pdf?id=P5oAeWZ1uu) \\
@@ -27,14 +35,6 @@ Yue Niu, Zhaokai Sun, **Chunchun Chen**, Xiaofeng Cao, Xin Sun, Hanli Wang, Ambu
 Jinyang Wu, Yang Liu, **Chunchun Chen**, Xiaofeng Cao, Yichao Tang, Yi Bin, Rui Fan, Xin Sun, Wei Ye
 </div>
 </div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR-27</div><img src='images/TFC-KD.png' alt="TFC-KD overview" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-[Teachers Are Not Equal: Task-Flow Conditional Cross-Layer Knowledge Distillation for Efficient Flow-Based VLA Models](https://openreview.net/pdf?id=CKUYgOyb5Z) \\
-Bohan Li\*, **Chunchun Chen**\*, Zhengxuan Chen, Xiaofeng Cao, Yi Bin, Yuanqiang Zhou, Rui Fan, Xin Sun, Wei Ye
-</div>
-</div>
-
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS-26</div><img src='images/TRACE.png' alt="not available" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
