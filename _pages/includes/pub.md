@@ -10,7 +10,7 @@
 - **Hierarchical Urban Representation Pretraining from Large-Scale Geospatial Data**. Yuxing Zhang, Yixuan Wang, Yixuan Jiang, Changwen Zhao, Jun Wang, **Chunchun Chen**, Yiwei Fu, Jing Liu, Guanjie Zheng, Guirong Xue, Linghe Kong. *ICLR 2027*.
 - **UniCO: Fostering Cross-Domain and Cross-Modal Generalization for Graph Foundation Models via Unified Covariance Operators**. Yue Niu, Zhaokai Sun, **Chunchun Chen**, Xiaofeng Cao, Xin Sun, Hanli Wang, Ambuj Singh, Wei Ye. *ICLR 2027*.
 - **Think Simpler to Solve Harder: Difficulty-Aware Adaptive Reasoning via Token Entropy**. Jinyang Wu, Yang Liu, **Chunchun Chen**, Xiaofeng Cao, Yichao Tang, Yi Bin, Rui Fan, Xin Sun, Wei Ye. *ICLR 2027*.
-- **Teachers Are Not Equal: Task-Flow Conditional Cross-Layer Knowledge Distillation for Efficient Flow-Based VLA Models**. Bohan Li, **Chunchun Chen**, Zhengxuan Chen, Xiaofeng Cao, Yi Bin, Yuanqiang Zhou, Rui Fan, Xin Sun, Wei Ye. *ICLR 2027*.
+- **Teachers Are Not Equal: Task-Flow Conditional Cross-Layer Knowledge Distillation for Efficient Flow-Based VLA Models**. Bohan Li\*, **Chunchun Chen**\*, Zhengxuan Chen, Xiaofeng Cao, Yi Bin, Yuanqiang Zhou, Rui Fan, Xin Sun, Wei Ye. *ICLR 2027*.
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS-26</div><img src='images/TRACE.png' alt="not available" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
